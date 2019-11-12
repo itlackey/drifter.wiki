@@ -11,4 +11,4 @@ Given drifter's simple CLI this process can be fully automated once drifter is i
 
 But wait, there's more! The drifter package manager means drifter isn't just an application, it's an ecosystem. `dpm` working similarly to the NodeJS package manager (npm). 
 
-`dpm install' let's you add applications to your drifter by passing the location of a tar ball. This means you can add your favorite applications sync logic to drifter to ensure your application is setup correctly on all of your workstations.
+`dpm install` let's you add application packages to your drifter by passing the location of a tar ball. This means you can add your favorite applications sync logic to drifter to ensure your application is setup correctly on all of your workstations.
