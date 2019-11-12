@@ -1,0 +1,1 @@
+drifter uses a git config file to with custom settings to store it's configuration. Again leveraging git allows us to reuse our knowledge to make drifter easy to work with.
