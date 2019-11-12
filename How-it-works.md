@@ -9,6 +9,8 @@ drifter will copy your settings to its local repo and then copy any user specifi
 * pre-sync.sh
 * post-sync.sh
 
+
+# The future
 ### User built/local apps
 
 Users can add their own or downloaded app packages to their local drifter. These will also be synced in the drifter repo.
