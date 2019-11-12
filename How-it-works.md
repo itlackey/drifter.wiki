@@ -2,6 +2,8 @@ drifter is nothing more than a girl repo with your app settings and install scri
 
 drifter will copy your settings to its local repo and then copy any user specific scripts to the repos .bin folder.
 
+drifter also includes it's own app in the sync list by default. This enables `drifter init` to pull your configuration from an existing repo. Once the config is pulled down, you will be able to run `drifter sync` and your machine will apply the latest setting from the repo.
+
 
 ## User scripts
 
