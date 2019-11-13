@@ -1,8 +1,8 @@
 Here are the basic steps needed to get started with drifter.
 
 ```
-git clone [drifter url]
-./[drifter source folder]/install.sh --init
+git clone https://github.com/itlackey/drifter.git
+./drifter/install.sh --init
 ```
 Or leave off the `--init` switch and when you're ready to setup drifter run `drifter init`.
 
