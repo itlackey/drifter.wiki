@@ -1,10 +1,18 @@
 # Drifter Package Manager (dpm)
 
-Current dpm is just an idea to allow the community to contribute to the list of applications drifter supports. It will eventually be a package manager that will allow app packages to be published and installed outside of the main drifter install. Hopefully this feature set helps increase adoption and participation in the project.
+Current dpm is allows the community to contribute to the list of applications drifter supports. It is a package manager that allows app packages to be published and installed outside of the main drifter installation.
+
 
 ## Roadmap
+### Install mods
 
-### Build app packages
+dpm makes it easy to add mods to your drifter. It supports installing from folder, tar or git repos.
+
+`dpm install ~/Downloads/vscode.drifter/`
+`dom install vscode.drifter.tgz`
+`dom install https://github/xyz`
+
+### Build mods
 
 Users can create and package their own app packages.
 
@@ -17,7 +25,7 @@ Users can create and package their own app packages.
 Users can add their own or downloaded app packages to their local drifter. These will also be synced in the drifter repo.
 `dpm install ~/Downloads/kdenlive.drifter.tgz`
 
-### Remote app packages
+### mod registry
 
 Users can add app packages by downloading them from a URL or even a central repository of packages.
 `dpm install kdenlive`
