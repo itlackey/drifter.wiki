@@ -7,17 +7,20 @@ Current dpm is allows the community to contribute to the list of applications dr
 ### Install mods
 
 dpm makes it easy to add mods to your drifter. It supports installing from folder, tar or git repos.
-
-`dpm install ~/Downloads/vscode.drifter/`
-`dom install vscode.drifter.tgz`
-`dom install https://github/xyz`
+```
+dpm install ~/Downloads/vscode.drifter/
+dpm install vscode.drifter.tgz
+dpm install https://github/xyz
+```
 
 ### Build mods
 
 Users can create and package their own app packages.
 
-`dpm pack`
-`dpm pack ~/code/drifters/kdenlive`
+```
+dpm pack
+dpm pack "$DRIFTER_LOCAL_MODS/kdenlive"
+```
 
 ### Editing mods
 
