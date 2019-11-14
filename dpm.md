@@ -19,10 +19,17 @@ Users can create and package their own app packages.
 `dpm pack`
 `dpm pack ~/code/drifters/kdenlive`
 
+### Editing mods
 
-### Local app packages
+An existing global mod can be copied to the local mods directory so that it can be modified and override the global mod. Use the `hack` command to copy a mod to your local mod folder.
+
+`dpm hack vscode`
+
+
+### Local mods
 
 Users can add their own or downloaded app packages to their local drifter. These will also be synced in the drifter repo.
+
 `dpm install ~/Downloads/kdenlive.drifter.tgz`
 
 ### mod registry
