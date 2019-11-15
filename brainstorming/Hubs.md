@@ -1,3 +1,4 @@
+Hubs have become remotes and only one "remote type" is supported (namely git) but the concept of hubs could be brought back as "remote types." This could allow rclone to be used along side or instead of git for example. 
 
 # Hubs
 
